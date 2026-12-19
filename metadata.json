@@ -1,0 +1,6 @@
+{
+  "name": "محلل خصوصية الحالة",
+  "description": "WhatsApp Status Privacy Research Analyzer — bilingual Arabic/English cybersecurity research lab for status view tracking, read receipt privacy analysis, consent-based multi-account testing, and local SQLite telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

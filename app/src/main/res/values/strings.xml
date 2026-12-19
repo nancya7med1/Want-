@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محلل خصوصية الحالة</string>
+    <string name="app_subtitle">مختبر أبحاث خصوصية حالات واتساب</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_lab">المختبر</string>
+    <string name="nav_logs">السجلات</string>
+    <string name="nav_network">الشبكة</string>
+    <string name="nav_report">التقرير</string>
+
+    <!-- Common -->
+    <string name="lang_switch">EN</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="status_confirmed">مشاهدة مؤكدة</string>
+    <string name="status_inferred">حدث مستنتَج</string>
+    <string name="status_unknown">غير معروف</string>
+    <string name="receipts_on">إيصالات القراءة: مفعّلة</string>
+    <string name="receipts_off">إيصالات القراءة: معطّلة</string>
+    <string name="consent_verified">موافقة موثقة</string>
+    <string name="consent_pending">بانتظار الموافقة</string>
+    <string name="hidden_viewer">مشاهد مخفي (غير محدد)</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="close">إغلاق</string>
+    <string name="add">إضافة</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ إلى الحافظة</string>
+    <string name="demo_badge">بيانات مختبر تجريبية موافَق عليها</string>
+    <string name="error_generic">حدث خطأ غير متوقع</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">لوحة التحليل</string>
+    <string name="hero_badge">مختبر أمن سيبراني محلي</string>
+    <string name="hero_title">تحليل خصوصية حالات واتساب</string>
+    <string name="hero_desc">بيئة بحثية محلية قائمة على الموافقة المسبقة لمقارنة المشاهدات المرئية والأحداث المخفية وحدود التتبع.</string>
+    <string name="kpi_total">إجمالي الأحداث</string>
+    <string name="kpi_confirmed">مؤكدة</string>
+    <string name="kpi_inferred">مستنتجة</string>
+    <string name="kpi_unknown">غير معروفة</string>
+    <string name="chart_distribution_title">توزيع مستويات الثقة</string>
+    <string name="chart_timeline_title">النشاط الزمني (آخر 24 ساعة)</string>
+    <string name="epistemic_title">نطاق البيانات الحقيقية</string>
+    <string name="epistemic_body">لا يتصل هذا التطبيق بواجهات واتساب الخاصة ولا يتجاوز أي حماية خصوصية. أي هوية غير مدعومة بإيصال قراءة صريح أو سجل اختبار موافَق عليه تُصنَّف كغير معروفة.</string>
+    <string name="recent_events">أحدث الأحداث المحللة</string>
+    <string name="filter_all">الكل</string>
+    <string name="action_new_trial">تجربة جديدة</string>
+    <string name="action_import_log">استيراد سجل</string>
+    <string name="empty_events_title">لا توجد أحداث مطابقة</string>
+    <string name="empty_events_desc">استورد سجلات اختبار مصرح بها أو شغّل تجربة في المختبر.</string>
+    <string name="discrepancy_rate">معدل إخفاء المشاهدة</string>
+    <string name="active_accounts">الحسابات الاختبارية</string>
+
+    <!-- Consent Lab -->
+    <string name="lab_title">مختبر الاختبار بالموافقة</string>
+    <string name="lab_subtitle">حسابات اختبارية مملوكة للباحث مع توثيق الموافقة الصريحة</string>
+    <string name="accounts_section">الحسابات الاختبارية المصرّح بها</string>
+    <string name="add_account">إضافة حساب</string>
+    <string name="account_alias_label">الاسم الرمزي للحساب (مثل Researcher_D)</string>
+    <string name="account_role_publisher">ناشر الحالة</string>
+    <string name="account_role_viewer">مشاهد اختباري</string>
+    <string name="simulator_section">محاكي تعطيل إيصالات القراءة</string>
+    <string name="simulator_desc">قارن سلوك النظام لنفس المشاهدة الفعلية عند تفعيل إيصالات القراءة مقابل تعطيلها دون اختلاق أي أسماء.</string>
+    <string name="sim_run_pair">تشغيل مقارنة مزدوجة (A/B)</string>
+    <string name="sim_scenario_on">الحالة أ: إيصالات مفعّلة</string>
+    <string name="sim_scenario_off">الحالة ب: إيصالات معطّلة</string>
+    <string name="sim_publisher_sees">ما يراه الناشر</string>
+    <string name="sim_ground_truth">سجل الحقيقة الأرضية (الموافَق عليه)</string>
+    <string name="sim_result_on">يظهر رمز الحساب المؤكد وتصنَّف المشاهدة كمؤكدة (ثقة 100%).</string>
+    <string name="sim_result_off">يختفي المشاهد من قائمة الناشر. بدون سجل الحقيقة تبقى النتيجة غير معروفة.</string>
+    <string name="record_event_title">تسجيل حدث حالة تجريبي</string>
+    <string name="record_event_btn">حفظ في قاعدة البيانات</string>
+    <string name="event_note_label">ملاحظة التجربة (اختياري)</string>
+    <string name="include_ground_truth">تضمين سجل الحقيقة الأرضية من حساب المشاهد</string>
+    <string name="publisher_select">حساب الناشر</string>
+    <string name="viewer_select">حساب المشاهد</string>
+    <string name="post_title_label">معرّف/عنوان الحالة الاختبارية</string>
+    <string name="create_post_btn">نشر حالة اختبارية</string>
+    <string name="active_posts_section">الحالات الاختبارية النشطة</string>
+    <string name="consent_required_msg">يجب تفعيل الموافقة المسبقة لكلا الحسابين قبل تسجيل أي تجربة.</string>
+    <string name="account_added_msg">تمت إضافة الحساب الاختباري إلى SQLite</string>
+    <string name="pair_created_msg">تم حفظ المقارنة المزدوجة (A/B) وتحليل النتائج</string>
+    <string name="role_label">الدور</string>
+
+    <!-- Logs & Engine -->
+    <string name="logs_title">السجلات ومحرك التحليل</string>
+    <string name="logs_subtitle">استيراد ملفات JSON/CSV ومطابقة الطوابع الزمنية</string>
+    <string name="import_saf_btn">استيراد ملف (JSON / CSV)</string>
+    <string name="export_json_btn">تصدير قاعدة البيانات (JSON)</string>
+    <string name="paste_log_btn">لصق سجل يدوياً</string>
+    <string name="search_logs_hint">ابحث في الملاحظات أو الوسم أو السبب…</string>
+    <string name="correlation_window_label">نافذة المطابقة الزمنية</string>
+    <string name="minutes_fmt">%1$d دقيقة</string>
+    <string name="seconds_fmt">%1$d ثانية</string>
+    <string name="rerun_engine_btn">إعادة تشغيل المحرك</string>
+    <string name="import_success_fmt">تم استيراد وتحليل %1$d حدث بنجاح</string>
+    <string name="import_partial_fmt">تم استيراد %1$d سجل (تجاهل %2$d سطر غير صالح)</string>
+    <string name="import_error_empty">الملف فارغ أو لا يحتوي على سجلات صالحة</string>
+    <string name="event_detail_title">تفاصيل التحليل الجنائي</string>
+    <string name="detail_classification">التصنيف المعرفي</string>
+    <string name="detail_confidence">درجة الثقة</string>
+    <string name="detail_delta">فارق التوقيت عن النشر</string>
+    <string name="detail_pseudonym">الوسم المشفّر (SHA-256)</string>
+    <string name="detail_source">مصدر السجل</string>
+    <string name="detail_reasoning">تفسير المحرك</string>
+    <string name="detail_receipt">حالة إيصال القراءة</string>
+    <string name="detail_ground_truth">سجل الحقيقة الأرضية</string>
+    <string name="present">موجود</string>
+    <string name="absent">غير موجود</string>
+    <string name="paste_dialog_title">لصق سجل اختبار JSON أو CSV</string>
+    <string name="load_template">تحميل نموذج</string>
+    <string name="analyze_and_import">تحليل واستيراد</string>
+    <string name="export_success_msg">تم تصدير البيانات بصورة آمنة ومُعمّاة</string>
+
+    <!-- Network Lab -->
+    <string name="network_title">تحليل الشبكة الآمن للخصوصية</string>
+    <string name="network_subtitle">مراقبة وصفية للاتصال دون اعتراض المحتوى</string>
+    <string name="network_safety_banner">هذا القسم يقرأ حالة النقل من Android ConnectivityManager ويحلّل ملخصات التوقيت الوصفية المستوردة فقط. لا يفك تشفير TLS/Noise ولا يعترض حركة مستخدمين آخرين.</string>
+    <string name="live_transport_title">حالة النقل الحية للجهاز</string>
+    <string name="transport_type">نوع الاتصال</string>
+    <string name="transport_wifi">شبكة Wi-Fi</string>
+    <string name="transport_cellular">بيانات الهاتف</string>
+    <string name="transport_ethernet">إيثرنت</string>
+    <string name="transport_vpn">VPN نشط</string>
+    <string name="transport_none">غير متصل</string>
+    <string name="validated_label">تحقق الاتصال</string>
+    <string name="metered_label">محدود البيانات</string>
+    <string name="bandwidth_label">تقدير السرعة (Down/Up)</string>
+    <string name="capture_snapshot_btn">حفظ لقطة وصفية</string>
+    <string name="snapshot_saved_msg">تم حفظ لقطة حالة الشبكة في SQLite</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="metadata_chart_title">تحليل حجم الحزم الوصفية مقابل الزمن</string>
+    <string name="network_obs_list">اللقطات الوصفية المحفوظة</string>
+    <string name="add_lab_obs">تسجيل ملاحظة مخبرية</string>
+    <string name="obs_protocol_label">البروتوكول (مثل TLS 1.3 / QUIC)</string>
+    <string name="obs_bytes_label">الحجم التقريبي (بايت)</string>
+    <string name="obs_rtt_label">زمن الاستجابة RTT (مللي ثانية)</string>
+    <string name="obs_phase_label">المرحلة التجريبية</string>
+    <string name="obs_note_label">ملاحظة</string>
+
+    <!-- Report & Settings -->
+    <string name="report_title">التقرير الأكاديمي وإعدادات البناء</string>
+    <string name="report_subtitle">المنهجية، الحدود، الأخلاقيات، وبناء APK موقع</string>
+    <string name="export_report_btn">تصدير التقرير (.md)</string>
+    <string name="share_report_btn">مشاركة الملخص</string>
+    <string name="report_exported_msg">تم تصدير التقرير الأكاديمي بنجاح</string>
+    <string name="data_controls_title">أمان البيانات المحلية (SQLite)</string>
+    <string name="reset_demo_btn">إعادة تحميل العرض التجريبي</string>
+    <string name="wipe_data_btn">مسح جميع السجلات المحلية</string>
+    <string name="wipe_confirm_title">تأكيد المسح النهائي</string>
+    <string name="wipe_confirm_body">سيؤدي ذلك إلى حذف جميع الحسابات الاختبارية والأحداث ولقطات الشبكة من قاعدة بيانات SQLite المحلية نهائياً.</string>
+    <string name="data_wiped_msg">تم مسح قاعدة البيانات المحلية بنجاح</string>
+    <string name="demo_reloaded_msg">تمت إعادة إنشاء العرض التجريبي الموافَق عليه</string>
+    <string name="language_section">اللغة / Language</string>
+    <string name="build_guide_title">تعليمات بناء ملف APK موقع (Release)</string>
+    <string name="live_metrics_title">ملخص النتائج الحية من SQLite</string>
+</resources>

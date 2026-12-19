@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Status Privacy Lab</string>
+    <string name="app_subtitle">WhatsApp Status Privacy Research Analyzer</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_lab">Lab</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_report">Report</string>
+
+    <!-- Common -->
+    <string name="lang_switch">AR</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="status_confirmed">Confirmed View</string>
+    <string name="status_inferred">Inferred Event</string>
+    <string name="status_unknown">Unknown / Hidden</string>
+    <string name="receipts_on">Read Receipts: ON</string>
+    <string name="receipts_off">Read Receipts: OFF</string>
+    <string name="consent_verified">Consent Verified</string>
+    <string name="consent_pending">Consent Pending</string>
+    <string name="hidden_viewer">Hidden Viewer (Unresolved)</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="add">Add</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="demo_badge">Consenting Demo Lab Dataset</string>
+    <string name="error_generic">An unexpected error occurred</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Analysis Dashboard</string>
+    <string name="hero_badge">LOCAL CYBERSECURITY LAB</string>
+    <string name="hero_title">WhatsApp Status Privacy Analyzer</string>
+    <string name="hero_desc">Consent-based research lab comparing visible view receipts, suppressed events, and tracking limitations.</string>
+    <string name="kpi_total">Total Events</string>
+    <string name="kpi_confirmed">Confirmed</string>
+    <string name="kpi_inferred">Inferred</string>
+    <string name="kpi_unknown">Unknown</string>
+    <string name="chart_distribution_title">Confidence Classification</string>
+    <string name="chart_timeline_title">Event Timeline (Last 24h)</string>
+    <string name="epistemic_title">Real Data Boundary</string>
+    <string name="epistemic_body">This app does not access private WhatsApp APIs or bypass privacy protections. Any viewer not supported by an explicit receipt or consenting ground-truth log is strictly labeled Unknown.</string>
+    <string name="recent_events">Recent Analyzed Events</string>
+    <string name="filter_all">All</string>
+    <string name="action_new_trial">New Trial</string>
+    <string name="action_import_log">Import Log</string>
+    <string name="empty_events_title">No matching events</string>
+    <string name="empty_events_desc">Import authorized test logs or run a consenting trial inside the Lab.</string>
+    <string name="discrepancy_rate">Suppressed View Rate</string>
+    <string name="active_accounts">Test Accounts</string>
+
+    <!-- Consent Lab -->
+    <string name="lab_title">Consent Testing Lab</string>
+    <string name="lab_subtitle">Researcher-owned test accounts with explicit verified consent</string>
+    <string name="accounts_section">Authorized Test Accounts</string>
+    <string name="add_account">Add Account</string>
+    <string name="account_alias_label">Account alias (e.g., Researcher_D)</string>
+    <string name="account_role_publisher">Status Publisher</string>
+    <string name="account_role_viewer">Test Viewer</string>
+    <string name="simulator_section">Read Receipts Simulator</string>
+    <string name="simulator_desc">Compare system behavior for the exact same viewing event with Read Receipts ON vs OFF without fabricating names.</string>
+    <string name="sim_run_pair">Run Paired Trial (A/B)</string>
+    <string name="sim_scenario_on">Case A: Receipts ON</string>
+    <string name="sim_scenario_off">Case B: Receipts OFF</string>
+    <string name="sim_publisher_sees">Publisher Observes</string>
+    <string name="sim_ground_truth">Ground-Truth Log (Consenting)</string>
+    <string name="sim_result_on">Account token appears in viewer list → classified Confirmed (100%).</string>
+    <string name="sim_result_off">Viewer absent from publisher list. Without ground-truth log, result remains Unknown.</string>
+    <string name="record_event_title">Record Controlled Status Event</string>
+    <string name="record_event_btn">Save to SQLite</string>
+    <string name="event_note_label">Experiment note (optional)</string>
+    <string name="include_ground_truth">Include consenting viewer ground-truth log</string>
+    <string name="publisher_select">Publisher Account</string>
+    <string name="viewer_select">Viewer Account</string>
+    <string name="post_title_label">Test status ID / title</string>
+    <string name="create_post_btn">Create Test Status</string>
+    <string name="active_posts_section">Active Test Status Posts</string>
+    <string name="consent_required_msg">Explicit consent must be enabled on both accounts before logging a trial.</string>
+    <string name="account_added_msg">Test account saved to SQLite</string>
+    <string name="pair_created_msg">Paired A/B comparison recorded and analyzed</string>
+    <string name="role_label">Role</string>
+
+    <!-- Logs & Engine -->
+    <string name="logs_title">Logs &amp; Research Engine</string>
+    <string name="logs_subtitle">Authorized JSON/CSV import and timestamp correlation</string>
+    <string name="import_saf_btn">Import File (JSON / CSV)</string>
+    <string name="export_json_btn">Export SQLite (JSON)</string>
+    <string name="paste_log_btn">Paste Log</string>
+    <string name="search_logs_hint">Search notes, hash, or reasoning…</string>
+    <string name="correlation_window_label">Correlation Window</string>
+    <string name="minutes_fmt">%1$d min</string>
+    <string name="seconds_fmt">%1$d sec</string>
+    <string name="rerun_engine_btn">Re-run Engine</string>
+    <string name="import_success_fmt">Imported &amp; analyzed %1$d events</string>
+    <string name="import_partial_fmt">Imported %1$d records (%2$d invalid lines skipped)</string>
+    <string name="import_error_empty">File is empty or contains no valid records</string>
+    <string name="event_detail_title">Forensic Event Detail</string>
+    <string name="detail_classification">Epistemic Class</string>
+    <string name="detail_confidence">Confidence Score</string>
+    <string name="detail_delta">Time Delta vs Post</string>
+    <string name="detail_pseudonym">Pseudonym Hash (SHA-256)</string>
+    <string name="detail_source">Log Source</string>
+    <string name="detail_reasoning">Engine Reasoning</string>
+    <string name="detail_receipt">Read Receipt State</string>
+    <string name="detail_ground_truth">Ground-Truth Log</string>
+    <string name="present">Present</string>
+    <string name="absent">Absent</string>
+    <string name="paste_dialog_title">Paste Authorized JSON or CSV Log</string>
+    <string name="load_template">Load Template</string>
+    <string name="analyze_and_import">Analyze &amp; Import</string>
+    <string name="export_success_msg">Pseudonymized dataset exported securely</string>
+
+    <!-- Network Lab -->
+    <string name="network_title">Privacy-Safe Network Lab</string>
+    <string name="network_subtitle">Passive transport telemetry with zero payload interception</string>
+    <string name="network_safety_banner">Reads active transport metadata via Android ConnectivityManager and analyzes imported timing summaries only. No TLS/Noise decryption and no third-party traffic interception.</string>
+    <string name="live_transport_title">Live Device Transport</string>
+    <string name="transport_type">Transport Type</string>
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_cellular">Cellular</string>
+    <string name="transport_ethernet">Ethernet</string>
+    <string name="transport_vpn">VPN Active</string>
+    <string name="transport_none">Offline</string>
+    <string name="validated_label">Validated</string>
+    <string name="metered_label">Metered</string>
+    <string name="bandwidth_label">Est. Bandwidth (Down/Up)</string>
+    <string name="capture_snapshot_btn">Record Snapshot</string>
+    <string name="snapshot_saved_msg">Network metadata snapshot saved to SQLite</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="metadata_chart_title">Metadata Burst Size vs Time</string>
+    <string name="network_obs_list">Saved Metadata Snapshots</string>
+    <string name="add_lab_obs">Log Lab Observation</string>
+    <string name="obs_protocol_label">Protocol (e.g., TLS 1.3 / QUIC)</string>
+    <string name="obs_bytes_label">Approx. Bytes</string>
+    <string name="obs_rtt_label">RTT (ms)</string>
+    <string name="obs_phase_label">Experiment Phase</string>
+    <string name="obs_note_label">Note</string>
+
+    <!-- Report & Settings -->
+    <string name="report_title">Academic Report &amp; Build Guide</string>
+    <string name="report_subtitle">Methodology, limits, ethics, and signed release APK steps</string>
+    <string name="export_report_btn">Export Report (.md)</string>
+    <string name="share_report_btn">Share Summary</string>
+    <string name="report_exported_msg">Academic report exported successfully</string>
+    <string name="data_controls_title">Local SQLite Data Security</string>
+    <string name="reset_demo_btn">Reload Demo Dataset</string>
+    <string name="wipe_data_btn">Wipe All Local Records</string>
+    <string name="wipe_confirm_title">Confirm Permanent Wipe</string>
+    <string name="wipe_confirm_body">This will permanently remove all test accounts, events, status posts, and network snapshots from the local SQLite database.</string>
+    <string name="data_wiped_msg">Local database wiped</string>
+    <string name="demo_reloaded_msg">Consenting demo dataset reloaded</string>
+    <string name="language_section">Language / اللغة</string>
+    <string name="build_guide_title">Signed Release APK Build Instructions</string>
+    <string name="live_metrics_title">Live Empirical SQLite Summary</string>
+</resources>
